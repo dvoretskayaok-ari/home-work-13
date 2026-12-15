@@ -25,8 +25,12 @@ const kennelInfo = {
 console.log("Дані про розташування:", kennelInfo);
 kennelInfo.city = "Одеса";
 console.log("Дані про ПІСЛЯ мутації поля city:", kennelInfo);
-kennelInfo.country = "Polend";
-console.log("Дані про ПІСЛЯ мутації поля country:", kennelInfo)
+kennelInfo.country = "Poland";
+console.log("Дані про ПІСЛЯ мутації поля country:", kennelInfo);
+let walkTime = 30;
+console.log(walkTime);
+walkTime = 50;
+console.log(walkTime);
 
 console.log("3.Форматування числа у рядок через toFixed(2)");
 const dogWeight = 10.546;
@@ -38,7 +42,6 @@ console.log("4.Граничні випадки чисел");
 const dogWeightInput = "520гр";
 const inforWeight = Number(dogWeightInput);
 console.log(inforWeight);
-console.log(Number.isNaN(dogWeightInput));
 console.log(Number.isNaN(inforWeight));
 
 const bigValue = 100n;
